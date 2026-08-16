@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files - IMPORTANT for Task 1
+# Uncomment if your dataset is >100MB. GitHub doesn't allow big files
+# data/*.csv
+# data/*.xlsx
+# data/*.parquet
+# data/*.db
+
+# Cleaned dataset - keep if small, else ignore
+# data/cleaned_*.csv
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dashboards output
+dashboards/*.html
+dashboards/*.png
